@@ -108,7 +108,7 @@ const themeToggle = document.getElementById("themeToggle");
 
       try {
 
-        const response = await fetch("/api/contact", {
+const response = await fetch("https://cyber-security-awarness.vercel.app/api/contact", {    
           method: "POST",
 
           headers: {
