@@ -1,11 +1,12 @@
 from flask import Flask, request, jsonify, send_from_directory
+from flask_cors import CORS
 from pathlib import Path
 from datetime import datetime
 import json
 import re
 import os
-
 app = Flask(__name__)
+CORS(app)
 
 # Project folder (backend se ek folder upar)
 ROOT = Path(__file__).resolve().parent.parent
