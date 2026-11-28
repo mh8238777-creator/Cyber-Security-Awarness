@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Quiz | CyberSecurity Awarness</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="navbar">
+<a href="index.html" class="logo">🛡 Cyber<span>Security Awareness</span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="navLinks">
+<a href="index.html">Home</a><a href="about.html">About</a>
+<a href="threats.html">Threats</a><a href="tips.html">Safety Tips</a>
+<a class="active" href="quiz.html">Quiz</a><a href="contact.html">Contact</a>
+</nav>
+<button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<main class="page-container">
+<section class="page-hero">
+<span class="tag">TEST YOUR KNOWLEDGE</span>
+<h1>Cyber Security <span>Quiz</span></h1>
+<p>Challenge yourself and become a smarter digital citizen.</p>
+</section>
+
+<section class="quiz-container">
+<div class="quiz-top">
+<span id="questionCount">Question 1 of 10</span>
+<span class="timer">⏱ <span id="timer">60</span>s</span>
+</div>
+<div class="progress-track"><div id="progressBar"></div></div>
+<div id="quizArea">
+<h2 id="question">Loading question...</h2>
+<div id="answers" class="answer-list"></div>
+<p id="feedback" class="feedback" aria-live="polite"></p>
+<button id="nextBtn" class="btn primary" disabled>Next Question →</button>
+</div>
+<div id="quizResult" hidden>
+<div class="result-icon">🏆</div>
+<h2>Quiz Completed!</h2>
+<h3 id="finalScore"></h3>
+<p id="resultMessage"></p>
+<button id="restartBtn" class="btn primary">Try Again ↻</button>
+</div>
+</section>
+</main>
+<footer class="footer"><p>© 2026 CyberSecurity Awarness | Keep Learning!</p></footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | CyberSecurity Awareness</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="navbar">
+<a href="index.html" class="logo">🛡 Cyber<span>Security Awareness</span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="navLinks">
+<a href="index.html">Home</a><a href="about.html">About</a>
+<a href="threats.html">Threats</a><a href="tips.html">Safety Tips</a>
+<a href="quiz.html">Quiz</a><a class="active" href="contact.html">Contact</a>
+</nav>
+<button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<main class="page-container">
+<section class="page-hero">
+<span class="tag">GET IN TOUCH</span>
+<h1>Contact <span>Us</span></h1>
+<p>Have a question or suggestion? Send us a message.</p>
+</section>
+
+<section class="contact-layout">
+<div class="contact-info">
+<h2>Let's Connect!</h2>
+<p>We welcome your feedback and questions about our cyber awareness project.</p>
+<div class="contact-item">📧 <span>Project Contact</span></div>
+<div class="contact-item">🛡 <span>Cyber Security Awareness</span></div>
+<div class="contact-item">🌐 <span>Educational Website</span></div>
+</div>
+
+<form class="contact-form" id="contactForm">
+<label for="name">Your Name</label>
+<input type="text" id="name" placeholder="Enter your name" required maxlength="80">
+
+<label for="email">Email Address</label>
+<input type="email" id="email" placeholder="Enter your email" required>
+
+<label for="subject">Subject</label>
+<input type="text" id="subject" placeholder="Message subject" required maxlength="120">
+
+<label for="message">Your Message</label>
+<textarea id="message" rows="5" placeholder="Write your message..." required maxlength="2000"></textarea>
+
+<button type="submit" class="btn primary">Send Message →</button>
+<p id="contactStatus" aria-live="polite"></p>
+</form>
+</section>
+</main>
+<footer class="footer"><p>© 2026 CyberSecurity Awarness | Thank You For Visiting!</p></footer>
+</body>
+</html>
