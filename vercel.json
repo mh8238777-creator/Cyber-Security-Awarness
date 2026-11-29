@@ -3,11 +3,10 @@
   "builds": [
     {
       "src": "backend/app.py",
-      "use": "@vercel/python",
-      "config": { "includeFiles": ["*.html", "*.css", "*.js"] }
+      "use": "@vercel/python"
     }
   ],
   "routes": [
-    { "src": "/(.*)", "dest": "backend/app.py" }
+    { "src": "/api/(.*)", "dest": "backend/app.py" }
   ]
 }
